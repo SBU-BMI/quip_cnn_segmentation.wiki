@@ -1,4 +1,8 @@
-Welcome to the quip_cnn_segmentation wiki!
+Dataset of Segmented Nuclei in Hematoxylin and Eosin Stained Histopathology Images of 10 Cancer Types
+
+
+== Description ==
+
 
 <p xmlns:dct="http://purl.org/dc/terms/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
  <a rel="license"
