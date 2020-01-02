@@ -1,9 +1,7 @@
 Dataset of Segmented Nuclei in Hematoxylin and Eosin Stained Histopathology Images of 10 Cancer Types
 
-
 == DOI ==
-Please visit the following page for the dataset:
-https://doi.org/10.7937/tcia.2019.4a4dkp9u
+Please visit the DOI for the dataset https://doi.org/10.7937/tcia.2019.4a4dkp9u
 
 <p xmlns:dct="http://purl.org/dc/terms/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
  <a rel="license"
