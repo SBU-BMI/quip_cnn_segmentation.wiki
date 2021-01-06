@@ -1,4 +1,4 @@
-### Step 1: clone code from github master branch from my host
+### Step 1: clone code from github master branch to your host
 git clone https://github.com/SBU-BMI/quip_cnn_segmentation.git
 
 ### Step 2: login in one of BMI cluster computing node
