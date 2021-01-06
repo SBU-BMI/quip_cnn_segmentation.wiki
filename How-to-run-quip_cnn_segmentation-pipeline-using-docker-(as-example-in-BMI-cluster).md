@@ -15,14 +15,14 @@ cd to /home/bwang/quip_cnn_segmentation \
 **docker build -t quip_cnn_segmentation .**
 
 ### Step 5: Confirm docker image is generated successfully
- docker images
-For example docker image list is 
+ docker images \
+For example docker image list is \
 quip_cnn_segmentation       latest      e2169e73c093        About a minute ago   6.53GB
 
 ### Step 6: create host-folder and subfolder svs  and copy svs image files to this subfolder svs
- for example:
- host folder: /home/bwang/quip_cnn_segment_test
- image folder:/home/bwang/quip_cnn_segment_test/svs
+ for example: \
+ host folder: /home/bwang/quip_cnn_segment_test \
+ image folder:/home/bwang/quip_cnn_segment_test/svs \
  
 ### Step 7: run docker container
 nvidia-docker run --name quip-segmentation -itd \
@@ -55,10 +55,10 @@ nvidia-docker run --name quip-segmentation -itd \
 
 ### Step 8: check segmentation results
 segmentation output folder: <host-folder>/seg_tiles/
-for example:
-segmentation output folder: /home/bwang/quip_cnn_segment_test/seg_tiles/
-this folder includes ***.png files, ***features.csv files and ***algmeta.json files.
+for example: \
+segmentation output folder: /home/bwang/quip_cnn_segment_test/seg_tiles/ \
+this folder includes ***.png files, ***features.csv files and ***algmeta.json files. \
 
-log file folder: <host-folder>/logs/
+log file folder: <host-folder>/logs/ \
 for example:/home/bwang/quip_cnn_segment_test/logs/
 
