@@ -45,7 +45,7 @@ The docker container does everything: tiling, detection and segmentation, csv an
   -e NPROCS=12 \
   quip_cnn_segmentation run_wsi_seg.sh
   
-//example 2:
+//example 2: \
 //default value \
 // CUDA_VISIBLE_DEVICES=0 \
 // NPROCS=12  \
@@ -57,7 +57,7 @@ nvidia-docker run --name quip-segmentation -itd \
 segmentation output folder: <host-folder>/seg_tiles/ \
 for example: \
 segmentation output folder: /home/bwang/quip_cnn_segment_test/seg_tiles/ \
-this folder includes ***.png files, ***features.csv files and ***algmeta.json files. \
+this folder includes ***.png files, ***features.csv files and ***algmeta.json files.
 
 log file folder: <host-folder>/logs/ \
 for example:/home/bwang/quip_cnn_segment_test/logs/
