@@ -9,9 +9,9 @@ nvidia-smi
 to find which gpu id is available.
 
 ### Step 4: build docker image, if docker image "quip_cnn_segmentation" exists, delete it first
-cd to <your path to github download>quip_cnn_segmentation;
-for example 
-cd to /home/bwang/quip_cnn_segmentation
+cd to <your path to github download>quip_cnn_segmentation; \
+for example \
+cd to /home/bwang/quip_cnn_segmentation \
 **docker build -t quip_cnn_segmentation .**
 
 ### Step 5: Confirm docker image is generated successfully
