@@ -1,21 +1,21 @@
 ### Step 1: clone code from github master branch to your host
-git clone https://github.com/SBU-BMI/quip_cnn_segmentation.git
+**git clone https://github.com/SBU-BMI/quip_cnn_segmentation.git**
 
 ### Step 2: login in one of BMI cluster computing node
-ssh node002
+**ssh node002**
 
 ### Step 3: check gpu usage in your machine (computing node)
-nvidia-smi
+**nvidia-smi**
 to find which gpu id is available.
 
 ### Step 4: build docker image, if docker image "quip_cnn_segmentation" exists, delete it first
 cd to <your path to github download>quip_cnn_segmentation; \
 for example \
-cd to /home/bwang/quip_cnn_segmentation \
+**cd to /home/bwang/quip_cnn_segmentation **\
 **docker build -t quip_cnn_segmentation .**
 
 ### Step 5: Confirm docker image is generated successfully
- docker images \
+ **docker images** \
 For example docker image list is \
 quip_cnn_segmentation       latest      e2169e73c093        About a minute ago   6.53GB
 
